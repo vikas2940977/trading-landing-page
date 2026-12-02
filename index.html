@@ -5,129 +5,213 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TRADE WITH VIKAS</title>
-<meta name="description" content="Explore stock market education, market insights and trading updates with Trade With Vikas.">
+
 <style>
 *{box-sizing:border-box}
 body{
- margin:0;background:#080a0e;color:#fff;
- font-family:Arial,sans-serif;text-align:center;
+ margin:0;
+ background:#070907;
+ color:white;
+ font-family:Arial,sans-serif;
+ text-align:center;
 }
 header{
  padding:25px 12px;
- background:#101319;
- border-bottom:1px solid #bd922d;
+ font-size:32px;
+ font-weight:900;
+ background:#10110e;
+ border-bottom:2px solid #e9bd35;
 }
-.brand{font-size:30px;font-weight:900;color:#f5c94b}
-.brand span{color:white}
-.tagline{font-size:12px;color:#c7c7c7;letter-spacing:2px}
-.hero{padding:35px 18px}
-.label{color:#f5c94b;letter-spacing:3px;font-size:12px}
-h1{font-size:34px;color:#f5c94b;margin:18px 0}
-p{color:#d0d0d0;line-height:1.7}
-.profile{
- width:190px;height:190px;border-radius:50%;
- object-fit:cover;border:5px solid #e8bd43;
- box-shadow:0 0 30px #b88c2b;
- margin:20px auto;
+header span{color:#ffce24}
+.subtitle{
+ color:#eac34d;
+ font-size:13px;
+ letter-spacing:2px;
+ margin-top:8px;
 }
+.hero{padding:28px 18px}
+h1{font-size:32px;color:#ffd02e}
+p{color:#ddd;line-height:1.7;font-size:16px}
 .chart{
- display:flex;align-items:end;justify-content:center;
- gap:12px;height:125px;margin:30px 0;
- border-bottom:1px solid #9c792a;
+ height:115px;
+ display:flex;
+ align-items:end;
+ justify-content:center;
+ gap:12px;
+ margin:25px auto 35px;
+ max-width:380px;
+ border-bottom:1px solid #9e7a20;
 }
-.candle{width:15px;position:relative;border-radius:3px}
-.candle:before{
- content:"";position:absolute;width:3px;height:calc(100% + 25px);
- background:inherit;left:6px;top:-12px;
+.bar{
+ width:17px;
+ position:relative;
+ border-radius:3px 3px 0 0;
 }
-.green{background:#12c878}
-.red{background:#ed4545}
+.bar:before{
+ content:"";
+ position:absolute;
+ width:3px;
+ height:calc(100% + 24px);
+ background:inherit;
+ left:7px;
+ top:-12px;
+}
+.green{background:#08d46b}
+.red{background:#f13d3d}
+
+/* Profile photo */
+.profile-box{
+ margin:25px auto 18px;
+}
+.profile{
+ width:230px;
+ height:230px;
+ border-radius:50%;
+ object-fit:cover;
+ object-position:center;
+ border:7px solid #ffd02e;
+ box-shadow:0 0 28px #d5a51e;
+ display:block;
+ margin:auto;
+}
+
+/* Telegram button directly below photo */
+.join{
+ display:flex;
+ align-items:center;
+ justify-content:center;
+ width:100%;
+ max-width:420px;
+ min-height:76px;
+ margin:18px auto 28px;
+ padding:16px 10px;
+ border-radius:50px;
+ background:linear-gradient(90deg,#ffbd00,#ffe65c);
+ color:#080808;
+ text-decoration:none;
+ font-size:21px;
+ font-weight:900;
+ box-shadow:0 0 22px #c99621;
+}
+.join:active{transform:scale(.98)}
+
+h2{color:#ffd02e;font-size:23px}
 .section{
- margin:20px auto;padding:22px 16px;
- max-width:480px;background:#131820;
- border:1px solid #55451f;border-radius:15px;
+ max-width:460px;
+ margin:20px auto;
+ padding:22px 15px;
+ background:#141710;
+ border:1px solid #66501c;
+ border-radius:15px;
 }
-h2{color:#f5c94b}
 .features{
- display:grid;grid-template-columns:1fr 1fr;gap:12px;
+ display:grid;
+ grid-template-columns:1fr 1fr;
+ gap:12px;
 }
 .feature{
- padding:18px 5px;background:#1c222b;
- border:1px solid #665326;border-radius:10px;
- font-size:14px;
+ padding:18px 5px;
+ border:1px solid #94721e;
+ border-radius:12px;
+ background:#1c2119;
+ font-weight:bold;
 }
-.join{
- display:block;max-width:340px;margin:28px auto;
- padding:18px 10px;border-radius:40px;
- background:linear-gradient(90deg,#dca51e,#ffe477);
- color:#111;text-decoration:none;
- font-size:19px;font-weight:900;
- box-shadow:0 0 20px #a47b20;
+.disclaimer{
+ color:#aaa;
+ font-size:12px;
+ line-height:1.6;
+ padding:20px;
 }
-.join:active{transform:scale(.97)}
-.small{font-size:12px;color:#999}
-footer{padding:25px 15px;color:#999;font-size:12px}
+footer{
+ padding:22px;
+ color:#999;
+ font-size:12px;
+}
 </style>
 </head>
+
 <body>
 
 <header>
- <div class="brand">TRADE WITH <span>VIKAS</span></div>
- <div class="tagline">STOCK MARKET COMMUNITY</div>
+ TRADE WITH <span>VIKAS</span>
+ <div class="subtitle">STOCK MARKET • TRADING • MARKET INSIGHTS</div>
 </header>
 
 <section class="hero">
- <div class="label">WELCOME TO OUR COMMUNITY</div>
- <h1>Explore The Stock Market</h1>
 
- <p>Discover market insights, trading education
- and stock market updates.</p>
+<div class="subtitle">WELCOME TO OUR COMMUNITY</div>
 
- <img src="vikas.jpg" class="profile"
- alt="Trade With Vikas Profile">
+<h1>Explore The Stock Market</h1>
 
- <h2>Learn. Explore. Stay Informed.</h2>
+<p>
+Learn about the stock market, explore trading concepts
+and discover educational market insights.
+</p>
 
- <div class="chart">
- <div class="candle green" style="height:45%"></div>
- <div class="candle red" style="height:65%"></div>
- <div class="candle green" style="height:55%"></div>
- <div class="candle green" style="height:85%"></div>
- <div class="candle red" style="height:70%"></div>
- <div class="candle green" style="height:95%"></div>
- <div class="candle green" style="height:75%"></div>
- <div class="candle red" style="height:88%"></div>
- <div class="candle green" style="height:100%"></div>
- </div>
+<div class="chart">
+<div class="bar green" style="height:45%"></div>
+<div class="bar red" style="height:65%"></div>
+<div class="bar green" style="height:55%"></div>
+<div class="bar green" style="height:85%"></div>
+<div class="bar red" style="height:70%"></div>
+<div class="bar green" style="height:95%"></div>
+<div class="bar green" style="height:75%"></div>
+<div class="bar red" style="height:88%"></div>
+<div class="bar green" style="height:100%"></div>
+</div>
 
- <div class="section">
- <h2>What We Offer</h2>
- <div class="features">
- <div class="feature">📊<br><br>Market Updates</div>
- <div class="feature">📈<br><br>Market Insights</div>
- <div class="feature">📚<br><br>Trading Education</div>
- <div class="feature">👥<br><br>Community</div>
- </div>
- </div>
+<!-- YOUR DP PHOTO -->
+<div class="profile-box">
+<img src="vikas.jpg" class="profile" alt="Trade With Vikas">
+</div>
 
- <div class="section">
- <h2>Join Our Telegram Community</h2>
- <p>Stay connected and explore stock market related educational content and updates.</p>
- <a class="join"
- href="https://t.me/+wqz6U82146o0OGFl"
- target="_blank">
- JOIN NOW ON TELEGRAM 🚀
- </a>
- <div class="small">Connect • Learn • Explore</div>
- </div>
+<!-- TELEGRAM BUTTON DIRECTLY BELOW DP -->
+<a class="join"
+href="https://t.me/+wqz6U82146o0OGFl"
+target="_blank">
+JOIN NOW ON TELEGRAM 🚀
+</a>
+
+<h2>MARKET INSIGHTS & TRADING EDUCATION</h2>
+
+<p>
+Explore market concepts, trading ideas and educational
+updates with the Trade With Vikas community.
+</p>
+
+<div class="section">
+<h2>What We Offer</h2>
+
+<div class="features">
+<div class="feature">📊<br><br>Market Updates</div>
+<div class="feature">📈<br><br>Market Insights</div>
+<div class="feature">📚<br><br>Trading Education</div>
+<div class="feature">👥<br><br>Trading Community</div>
+</div>
+</div>
+
+<div class="section">
+<h2>Join Our Community</h2>
+<p>Connect with us and explore educational market content.</p>
+<a class="join"
+href="https://t.me/+wqz6U82146o0OGFl"
+target="_blank">
+JOIN TELEGRAM NOW 🚀
+</a>
+</div>
+
+<div class="disclaimer">
+Stock market investments involve financial risk.
+No profit or return is guaranteed.
+Please make informed decisions.
+</div>
 
 </section>
 
 <footer>
-Risk Disclaimer: Stock market investments involve financial risk.
-No profit or return is guaranteed. Make informed decisions.
-<br><br>
 © 2026 TRADE WITH VIKAS
+<br><br>
+TRADE SMART • TRADE SAFE
 </footer>
 
 </body>
