@@ -5,214 +5,165 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>TRADE WITH VIKAS</title>
+<meta name="description" content="Trade With Vikas - Stock Market Education and Market Insights.">
 
 <style>
-*{box-sizing:border-box}
+*{box-sizing:border-box;margin:0;padding:0}
 body{
- margin:0;
- background:#070907;
- color:white;
+ background:#080a0e;
+ color:#fff;
  font-family:Arial,sans-serif;
  text-align:center;
 }
 header{
  padding:25px 12px;
- font-size:32px;
- font-weight:900;
- background:#10110e;
- border-bottom:2px solid #e9bd35;
+ background:#11151c;
+ border-bottom:2px solid #e9bd45;
 }
-header span{color:#ffce24}
-.subtitle{
- color:#eac34d;
- font-size:13px;
- letter-spacing:2px;
- margin-top:8px;
-}
-.hero{padding:28px 18px}
-h1{font-size:32px;color:#ffd02e}
-p{color:#ddd;line-height:1.7;font-size:16px}
-.chart{
- height:115px;
- display:flex;
- align-items:end;
- justify-content:center;
- gap:12px;
- margin:25px auto 35px;
- max-width:380px;
- border-bottom:1px solid #9e7a20;
-}
-.bar{
- width:17px;
- position:relative;
- border-radius:3px 3px 0 0;
-}
-.bar:before{
- content:"";
- position:absolute;
- width:3px;
- height:calc(100% + 24px);
- background:inherit;
- left:7px;
- top:-12px;
-}
-.green{background:#08d46b}
-.red{background:#f13d3d}
-
-/* Profile photo */
-.profile-box{
- margin:25px auto 18px;
-}
+.brand{font-size:29px;font-weight:900;color:#f5c943}
+.brand span{color:white}
+.tagline{font-size:12px;letter-spacing:2px;color:#ccc;margin-top:8px}
+.hero{padding:35px 18px}
+h1{font-size:32px;color:#f5ca45;margin:20px 0}
+p{font-size:16px;line-height:1.7;color:#ccc}
 .profile{
  width:230px;
  height:230px;
- border-radius:50%;
+ display:block;
+ margin:30px auto 22px;
  object-fit:cover;
  object-position:center;
- border:7px solid #ffd02e;
- box-shadow:0 0 28px #d5a51e;
- display:block;
- margin:auto;
+ border-radius:50%;
+ border:6px solid #f5ca45;
+ box-shadow:0 0 30px #b58b25;
 }
-
-/* Telegram button directly below photo */
 .join{
  display:flex;
- align-items:center;
  justify-content:center;
+ align-items:center;
  width:100%;
  max-width:420px;
- min-height:76px;
- margin:18px auto 28px;
- padding:16px 10px;
+ min-height:72px;
+ margin:0 auto 35px;
+ padding:15px;
  border-radius:50px;
- background:linear-gradient(90deg,#ffbd00,#ffe65c);
+ background:linear-gradient(90deg,#e8ae18,#ffe779);
  color:#080808;
  text-decoration:none;
- font-size:21px;
+ font-size:20px;
  font-weight:900;
- box-shadow:0 0 22px #c99621;
+ box-shadow:0 0 22px #b68b28;
 }
-.join:active{transform:scale(.98)}
-
-h2{color:#ffd02e;font-size:23px}
+.join:active{transform:scale(.97)}
 .section{
  max-width:460px;
- margin:20px auto;
- padding:22px 15px;
- background:#141710;
- border:1px solid #66501c;
- border-radius:15px;
+ margin:25px auto;
+ padding:25px 16px;
+ border:1px solid #725921;
+ border-radius:16px;
+ background:#141a22;
 }
-.features{
+h2{font-size:23px;color:#f5ca45;margin-bottom:20px}
+.grid{
  display:grid;
  grid-template-columns:1fr 1fr;
  gap:12px;
 }
-.feature{
- padding:18px 5px;
- border:1px solid #94721e;
+.item{
+ padding:20px 7px;
+ background:#202630;
+ border:1px solid #665326;
  border-radius:12px;
- background:#1c2119;
- font-weight:bold;
+ font-size:15px;
+ line-height:1.7;
 }
 .disclaimer{
- color:#aaa;
- font-size:12px;
- line-height:1.6;
- padding:20px;
-}
-footer{
- padding:22px;
+ padding:30px 15px;
  color:#999;
  font-size:12px;
+ line-height:1.7;
 }
+footer{padding:20px;color:#999;font-size:12px}
 </style>
 </head>
 
 <body>
 
 <header>
- TRADE WITH <span>VIKAS</span>
- <div class="subtitle">STOCK MARKET • TRADING • MARKET INSIGHTS</div>
+ <div class="brand">TRADE WITH <span>VIKAS</span></div>
+ <div class="tagline">STOCK MARKET COMMUNITY</div>
 </header>
 
-<section class="hero">
+<main class="hero">
 
-<div class="subtitle">WELCOME TO OUR COMMUNITY</div>
+ <p style="color:#f5ca45;letter-spacing:3px">
+ WELCOME TO OUR COMMUNITY
+ </p>
 
-<h1>Explore The Stock Market</h1>
+ <h1>Explore The Stock Market</h1>
 
-<p>
-Learn about the stock market, explore trading concepts
-and discover educational market insights.
-</p>
+ <p>
+ Discover stock market concepts, trading education
+ and market insights.
+ </p>
 
-<div class="chart">
-<div class="bar green" style="height:45%"></div>
-<div class="bar red" style="height:65%"></div>
-<div class="bar green" style="height:55%"></div>
-<div class="bar green" style="height:85%"></div>
-<div class="bar red" style="height:70%"></div>
-<div class="bar green" style="height:95%"></div>
-<div class="bar green" style="height:75%"></div>
-<div class="bar red" style="height:88%"></div>
-<div class="bar green" style="height:100%"></div>
-</div>
+ <!-- YOUR ACTUAL PROFILE PHOTO -->
+ <img
+ src="IMG_20261202_170835_285.jpg"
+ class="profile"
+ alt="Trade With Vikas"
+ >
 
-<!-- YOUR DP PHOTO -->
-<div class="profile-box">
-<img src="vikas.jpg" class="profile" alt="Trade With Vikas">
-</div>
+ <!-- TELEGRAM BUTTON DIRECTLY BELOW PHOTO -->
+ <a class="join"
+ href="https://t.me/+wqz6U82146o0OGFl"
+ target="_blank"
+ rel="noopener">
+ JOIN NOW ON TELEGRAM 🚀
+ </a>
 
-<!-- TELEGRAM BUTTON DIRECTLY BELOW DP -->
-<a class="join"
-href="https://t.me/+wqz6U82146o0OGFl"
-target="_blank">
-JOIN NOW ON TELEGRAM 🚀
-</a>
+ <div class="section">
+  <h2>MARKET INSIGHTS</h2>
+  <p>
+   Learn, explore and stay informed with
+   Trade With Vikas.
+  </p>
+ </div>
 
-<h2>MARKET INSIGHTS & TRADING EDUCATION</h2>
+ <div class="section">
+  <h2>WHAT WE OFFER</h2>
+  <div class="grid">
+   <div class="item">📊<br>Market Updates</div>
+   <div class="item">📈<br>Market Insights</div>
+   <div class="item">📚<br>Trading Education</div>
+   <div class="item">👥<br>Community</div>
+  </div>
+ </div>
 
-<p>
-Explore market concepts, trading ideas and educational
-updates with the Trade With Vikas community.
-</p>
+ <div class="section">
+  <h2>JOIN OUR COMMUNITY</h2>
+  <p>Connect with us on Telegram for educational updates.</p>
+  <br>
+  <a class="join"
+   href="https://t.me/+wqz6U82146o0OGFl"
+   target="_blank"
+   rel="noopener">
+   JOIN TELEGRAM 🚀
+  </a>
+ </div>
 
-<div class="section">
-<h2>What We Offer</h2>
-
-<div class="features">
-<div class="feature">📊<br><br>Market Updates</div>
-<div class="feature">📈<br><br>Market Insights</div>
-<div class="feature">📚<br><br>Trading Education</div>
-<div class="feature">👥<br><br>Trading Community</div>
-</div>
-</div>
-
-<div class="section">
-<h2>Join Our Community</h2>
-<p>Connect with us and explore educational market content.</p>
-<a class="join"
-href="https://t.me/+wqz6U82146o0OGFl"
-target="_blank">
-JOIN TELEGRAM NOW 🚀
-</a>
-</div>
+</main>
 
 <div class="disclaimer">
-Stock market investments involve financial risk.
-No profit or return is guaranteed.
-Please make informed decisions.
+ Stock market investments involve financial risk.
+ No profit or return is guaranteed.
+ Please make informed decisions.
 </div>
 
-</section>
-
 <footer>
-© 2026 TRADE WITH VIKAS
-<br><br>
-TRADE SMART • TRADE SAFE
+ © 2026 TRADE WITH VIKAS
 </footer>
 
 </body>
 </html>
+aa
